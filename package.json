@@ -5,9 +5,19 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "mobile:sync": "cap sync",
+    "mobile:open:android": "cap open android",
+    "mobile:open:ios": "cap open ios"
   },
-  "keywords": ["gebeta", "gabata", "mancala", "ethiopia", "multiplayer", "mongodb"],
+  "keywords": [
+    "gebeta",
+    "gabata",
+    "mancala",
+    "ethiopia",
+    "multiplayer",
+    "mongodb"
+  ],
   "author": "Gizachew Hatau",
   "license": "MIT",
   "dependencies": {
@@ -20,5 +30,11 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1"
   }
 }

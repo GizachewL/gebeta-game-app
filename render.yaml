@@ -3,7 +3,7 @@ services:
     name: gebeta
     runtime: node
     plan: free
-    buildCommand: npm install
+    buildCommand: npm ci --omit=dev
     startCommand: node server.js
     envVars:
       - key: MONGODB_URI
